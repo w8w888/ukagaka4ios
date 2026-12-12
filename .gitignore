@@ -1,0 +1,16 @@
+.DS_Store
+*:Zone.Identifier
+xcuserdata/
+art/beavers/build/
+__pycache__/
+*:Zone.Identifier
+Packages/ShioriEngines/.build/
+Packages/ShioriEngines/.swiftpm/
+
+# Never published (see scripts/release/make_public_copy.sh)
+reference_files/
+*.nar
+!Ghost_Widget_Project/DefaultNars/beaver_ghost.nar
+!Ghost_Widget_Project/TestGhosts/test_emily4.nar
+!Ghost_Widget_Project/TestGhosts/test_simplicity_template.nar
+!Ghost_Widget_Project/TestGhosts/test_konnoyayame.nar

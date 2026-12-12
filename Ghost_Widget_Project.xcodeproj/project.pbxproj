@@ -1,0 +1,945 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8922FCAF3070FA7100B6564E /* PreviewTail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCAC3070FA7100B6564E /* PreviewTail.swift */; };
+		8922FCAF3070FA7100B6564F /* StyledText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCAC3070FA7100B6564F /* StyledText.swift */; };
+		8922FCB03070FA7100B6564E /* Ghost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCA73070FA7100B6564E /* Ghost.swift */; };
+		8922FCB13070FA7100B6564E /* GhostImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCAA3070FA7100B6564E /* GhostImporter.swift */; };
+		8922FCB23070FA7100B6564E /* GhostConversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCA83070FA7100B6564E /* GhostConversation.swift */; };
+		8922FCB33070FA7100B6564E /* PreviewTail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCAC3070FA7100B6564E /* PreviewTail.swift */; };
+		8922FCB33070FA7100B6564F /* StyledText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCAC3070FA7100B6564F /* StyledText.swift */; };
+		8922FCB43070FA7100B6564E /* Ghost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCA73070FA7100B6564E /* Ghost.swift */; };
+		8922FCB63070FA7100B6564E /* GhostConversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCA83070FA7100B6564E /* GhostConversation.swift */; };
+		8922FCB93070FA7100B6564E /* Balloon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCB73070FA7100B6564E /* Balloon.swift */; };
+		8922FCBA3070FA7100B6564E /* BalloonImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCB83070FA7100B6564E /* BalloonImporter.swift */; };
+		8922FCBB3070FA7100B6564E /* Balloon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCB73070FA7100B6564E /* Balloon.swift */; };
+		8922FCBD3070FA7100B6564E /* GhostDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCBC3070FA7100B6564E /* GhostDictionary.swift */; };
+		8922FCBE3070FA7100B6564E /* GhostDictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FCBC3070FA7100B6564E /* GhostDictionary.swift */; };
+		8922FD023070FA7100B6564E /* GhostImporter+Images.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD013070FA7100B6564E /* GhostImporter+Images.swift */; };
+		8922FD043070FA7100B6564E /* GhostImporter+Satori.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD033070FA7100B6564E /* GhostImporter+Satori.swift */; };
+		8922FD063070FA7100B6564E /* GhostImporter+SakuraScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD053070FA7100B6564E /* GhostImporter+SakuraScript.swift */; };
+		8922FD083070FA7100B6564E /* GhostImporter+Dictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD073070FA7100B6564E /* GhostImporter+Dictionary.swift */; };
+		8922FD0A3070FA7100B6564E /* GhostMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD093070FA7100B6564E /* GhostMemory.swift */; };
+		8922FD0B3070FA7100B6564E /* GhostMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD093070FA7100B6564E /* GhostMemory.swift */; };
+		8922FD0D3070FA7100B6564E /* GhostImporter+Variables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD0C3070FA7100B6564E /* GhostImporter+Variables.swift */; };
+		8922FD0F3070FA7100B6564E /* SakuraScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD0E3070FA7100B6564E /* SakuraScript.swift */; };
+		8922FD103070FA7100B6564E /* SakuraScript.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD0E3070FA7100B6564E /* SakuraScript.swift */; };
+		8922FD123070FA7100B6564E /* GhostEngineSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD113070FA7100B6564E /* GhostEngineSession.swift */; };
+		8922FD133070FA7100B6564E /* GhostEngineSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD113070FA7100B6564E /* GhostEngineSession.swift */; };
+		8922FD163070FA7100B6564E /* EngineTranslation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD153070FA7100B6564E /* EngineTranslation.swift */; };
+		8922FD173070FA7100B6564E /* EngineTranslation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8922FD153070FA7100B6564E /* EngineTranslation.swift */; };
+		8931EB6B307F5D430061BC6B /* ShioriEngines in Frameworks */ = {isa = PBXBuildFile; productRef = 8931EB6A307F5D430061BC6B /* ShioriEngines */; };
+		8931EB6D307F5D430061BC6B /* ShioriEngines in Frameworks */ = {isa = PBXBuildFile; productRef = 8931EB6C307F5D430061BC6B /* ShioriEngines */; };
+		895E57FC306BA15D00995612 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 895E57FB306BA15D00995612 /* WidgetKit.framework */; };
+		895E57FE306BA15D00995612 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 895E57FD306BA15D00995612 /* SwiftUI.framework */; };
+		895E5809306BA15F00995612 /* Ghost Widget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 895E57F9306BA15D00995612 /* Ghost Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		895E59C3306BDAC800995612 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 895E59C2306BDAC800995612 /* ZIPFoundation */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8922FF033070FA7100B6564E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = Ghost_Widget_Project;
+		};
+		8922FE033070FA7100B6564E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = Ghost_Widget_Project;
+		};
+		895E5807306BA15F00995612 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 895E57F8306BA15D00995612;
+			remoteInfo = GhostWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		895E580E306BA15F00995612 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				895E5809306BA15F00995612 /* Ghost Widget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8922FF013070FA7100B6564E /* GhostUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GhostUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000120 /* Ukagaka Ghost Widget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ukagaka Ghost Widget.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8922FCA73070FA7100B6564E /* Ghost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ghost.swift; sourceTree = "<group>"; };
+		8922FCA83070FA7100B6564E /* GhostConversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostConversation.swift; sourceTree = "<group>"; };
+		8922FCAA3070FA7100B6564E /* GhostImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostImporter.swift; sourceTree = "<group>"; };
+		8922FCAC3070FA7100B6564E /* PreviewTail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewTail.swift; sourceTree = "<group>"; };
+		8922FCAC3070FA7100B6564F /* StyledText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyledText.swift; sourceTree = "<group>"; };
+		8922FCB73070FA7100B6564E /* Balloon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Balloon.swift; sourceTree = "<group>"; };
+		8922FCB83070FA7100B6564E /* BalloonImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalloonImporter.swift; sourceTree = "<group>"; };
+		8922FCBC3070FA7100B6564E /* GhostDictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostDictionary.swift; sourceTree = "<group>"; };
+		8922FD013070FA7100B6564E /* GhostImporter+Images.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GhostImporter+Images.swift"; sourceTree = "<group>"; };
+		8922FD033070FA7100B6564E /* GhostImporter+Satori.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GhostImporter+Satori.swift"; sourceTree = "<group>"; };
+		8922FD053070FA7100B6564E /* GhostImporter+SakuraScript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GhostImporter+SakuraScript.swift"; sourceTree = "<group>"; };
+		8922FD073070FA7100B6564E /* GhostImporter+Dictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GhostImporter+Dictionary.swift"; sourceTree = "<group>"; };
+		8922FD093070FA7100B6564E /* GhostMemory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostMemory.swift; sourceTree = "<group>"; };
+		8922FD0C3070FA7100B6564E /* GhostImporter+Variables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GhostImporter+Variables.swift"; sourceTree = "<group>"; };
+		8922FD0E3070FA7100B6564E /* SakuraScript.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SakuraScript.swift; sourceTree = "<group>"; };
+		8922FD113070FA7100B6564E /* GhostEngineSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostEngineSession.swift; sourceTree = "<group>"; };
+		8922FD153070FA7100B6564E /* EngineTranslation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineTranslation.swift; sourceTree = "<group>"; };
+		8922FE013070FA7100B6564E /* GhostWidgetTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GhostWidgetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		895E57F9306BA15D00995612 /* Ghost Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Ghost Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		895E57FB306BA15D00995612 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		895E57FD306BA15D00995612 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		895E5930306BC33A00995612 /* GhostWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GhostWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		895E580A306BA15F00995612 /* Exceptions for "GhostWidget" folder in "GhostWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 895E57F8306BA15D00995612 /* GhostWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8922FF023070FA7100B6564E /* GhostUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GhostUITests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* Ghost_Widget_Project */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Ghost_Widget_Project;
+			sourceTree = "<group>";
+		};
+		8922FE023070FA7100B6564E /* GhostWidgetTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GhostWidgetTests;
+			sourceTree = "<group>";
+		};
+		895E57FF306BA15D00995612 /* GhostWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				895E580A306BA15F00995612 /* Exceptions for "GhostWidget" folder in "GhostWidgetExtension" target */,
+			);
+			path = GhostWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8922FF073070FA7100B6564E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				8931EB6B307F5D430061BC6B /* ShioriEngines in Frameworks */,
+				895E59C3306BDAC800995612 /* ZIPFoundation in Frameworks */,
+			);
+		};
+		8922FE073070FA7100B6564E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		895E57F6306BA15D00995612 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				8931EB6D307F5D430061BC6B /* ShioriEngines in Frameworks */,
+				895E57FE306BA15D00995612 /* SwiftUI.framework in Frameworks */,
+				895E57FC306BA15D00995612 /* WidgetKit.framework in Frameworks */,
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				895E5930306BC33A00995612 /* GhostWidgetExtension.entitlements */,
+				000000000000000000000010 /* Ghost_Widget_Project */,
+				895E57FF306BA15D00995612 /* GhostWidget */,
+				8922FE023070FA7100B6564E /* GhostWidgetTests */,
+				8922FF023070FA7100B6564E /* GhostUITests */,
+				895E57FA306BA15D00995612 /* Frameworks */,
+				8922FCAE3070FA7100B6564E /* Shared */,
+				000000000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000120 /* Ukagaka Ghost Widget.app */,
+				895E57F9306BA15D00995612 /* Ghost Widget.appex */,
+				8922FE013070FA7100B6564E /* GhostWidgetTests.xctest */,
+				8922FF013070FA7100B6564E /* GhostUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8922FCA93070FA7100B6564E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8922FCA73070FA7100B6564E /* Ghost.swift */,
+				8922FCA83070FA7100B6564E /* GhostConversation.swift */,
+				8922FCB73070FA7100B6564E /* Balloon.swift */,
+				8922FCBC3070FA7100B6564E /* GhostDictionary.swift */,
+				8922FD093070FA7100B6564E /* GhostMemory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8922FCAB3070FA7100B6564E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8922FCAA3070FA7100B6564E /* GhostImporter.swift */,
+				8922FD013070FA7100B6564E /* GhostImporter+Images.swift */,
+				8922FD033070FA7100B6564E /* GhostImporter+Satori.swift */,
+				8922FD053070FA7100B6564E /* GhostImporter+SakuraScript.swift */,
+				8922FD073070FA7100B6564E /* GhostImporter+Dictionary.swift */,
+				8922FD0C3070FA7100B6564E /* GhostImporter+Variables.swift */,
+				8922FCB83070FA7100B6564E /* BalloonImporter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8922FCAD3070FA7100B6564E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8922FCAC3070FA7100B6564E /* PreviewTail.swift */,
+				8922FCAC3070FA7100B6564F /* StyledText.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8922FCAE3070FA7100B6564E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8922FD143070FA7100B6564E /* Engine */,
+				8922FCA93070FA7100B6564E /* Models */,
+				8922FCAB3070FA7100B6564E /* Services */,
+				8922FCAD3070FA7100B6564E /* Views */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8922FD143070FA7100B6564E /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				8922FD0E3070FA7100B6564E /* SakuraScript.swift */,
+				8922FD113070FA7100B6564E /* GhostEngineSession.swift */,
+				8922FD153070FA7100B6564E /* EngineTranslation.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		895E57FA306BA15D00995612 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				895E57FB306BA15D00995612 /* WidgetKit.framework */,
+				895E57FD306BA15D00995612 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8922FF053070FA7100B6564E /* GhostUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8922FF093070FA7100B6564E /* Build configuration list for PBXNativeTarget "GhostUITests" */;
+			buildPhases = (
+				8922FF063070FA7100B6564E /* Sources */,
+				8922FF073070FA7100B6564E /* Frameworks */,
+				8922FF083070FA7100B6564E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8922FF043070FA7100B6564E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8922FF023070FA7100B6564E /* GhostUITests */,
+			);
+			name = GhostUITests;
+			productName = GhostUITests;
+			productReference = 8922FF013070FA7100B6564E /* GhostUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		000000000000000100000000 /* Ghost_Widget_Project */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "Ghost_Widget_Project" */;
+			buildPhases = (
+				000000000000000120000000 /* Sources */,
+				000000000000000130000000 /* Frameworks */,
+				000000000000000140000000 /* Resources */,
+				895E580E306BA15F00995612 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				895E5808306BA15F00995612 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				000000000000000000000010 /* Ghost_Widget_Project */,
+			);
+			name = Ghost_Widget_Project;
+			packageProductDependencies = (
+				895E59C2306BDAC800995612 /* ZIPFoundation */,
+				8931EB6A307F5D430061BC6B /* ShioriEngines */,
+			);
+			productName = MyApp;
+			productReference = 000000000000000000000120 /* Ukagaka Ghost Widget.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8922FE053070FA7100B6564E /* GhostWidgetTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8922FE093070FA7100B6564E /* Build configuration list for PBXNativeTarget "GhostWidgetTests" */;
+			buildPhases = (
+				8922FE063070FA7100B6564E /* Sources */,
+				8922FE073070FA7100B6564E /* Frameworks */,
+				8922FE083070FA7100B6564E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8922FE043070FA7100B6564E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8922FE023070FA7100B6564E /* GhostWidgetTests */,
+			);
+			name = GhostWidgetTests;
+			productName = GhostWidgetTests;
+			productReference = 8922FE013070FA7100B6564E /* GhostWidgetTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		895E57F8306BA15D00995612 /* GhostWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 895E580B306BA15F00995612 /* Build configuration list for PBXNativeTarget "GhostWidgetExtension" */;
+			buildPhases = (
+				895E57F5306BA15D00995612 /* Sources */,
+				895E57F6306BA15D00995612 /* Frameworks */,
+				895E57F7306BA15D00995612 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				895E57FF306BA15D00995612 /* GhostWidget */,
+			);
+			name = GhostWidgetExtension;
+			packageProductDependencies = (
+				8931EB6C307F5D430061BC6B /* ShioriEngines */,
+			);
+			productName = GhostWidgetExtension;
+			productReference = 895E57F9306BA15D00995612 /* Ghost Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000100000000 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					8922FE053070FA7100B6564E = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
+					};
+					8922FF053070FA7100B6564E = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
+					};
+					895E57F8306BA15D00995612 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "Ghost_Widget_Project" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				895E59C1306BD90D00995612 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+				8931EB69307F5D430061BC6B /* XCLocalSwiftPackageReference "Packages/ShioriEngines" */,
+			);
+			preferredProjectObjectVersion = 90;
+			productRefGroup = 000000000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000100000000 /* Ghost_Widget_Project */,
+				895E57F8306BA15D00995612 /* GhostWidgetExtension */,
+				8922FE053070FA7100B6564E /* GhostWidgetTests */,
+				8922FF053070FA7100B6564E /* GhostUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8922FF083070FA7100B6564E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		8922FE083070FA7100B6564E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		895E57F7306BA15D00995612 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8922FF063070FA7100B6564E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		000000000000000120000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				8922FCAF3070FA7100B6564E /* PreviewTail.swift in Sources */,
+				8922FCAF3070FA7100B6564F /* StyledText.swift in Sources */,
+				8922FCB03070FA7100B6564E /* Ghost.swift in Sources */,
+				8922FCB13070FA7100B6564E /* GhostImporter.swift in Sources */,
+				8922FD023070FA7100B6564E /* GhostImporter+Images.swift in Sources */,
+				8922FD043070FA7100B6564E /* GhostImporter+Satori.swift in Sources */,
+				8922FD063070FA7100B6564E /* GhostImporter+SakuraScript.swift in Sources */,
+				8922FD083070FA7100B6564E /* GhostImporter+Dictionary.swift in Sources */,
+				8922FD0D3070FA7100B6564E /* GhostImporter+Variables.swift in Sources */,
+				8922FCB23070FA7100B6564E /* GhostConversation.swift in Sources */,
+				8922FD0A3070FA7100B6564E /* GhostMemory.swift in Sources */,
+				8922FD0F3070FA7100B6564E /* SakuraScript.swift in Sources */,
+				8922FD123070FA7100B6564E /* GhostEngineSession.swift in Sources */,
+				8922FD163070FA7100B6564E /* EngineTranslation.swift in Sources */,
+				8922FCB93070FA7100B6564E /* Balloon.swift in Sources */,
+				8922FCBA3070FA7100B6564E /* BalloonImporter.swift in Sources */,
+				8922FCBD3070FA7100B6564E /* GhostDictionary.swift in Sources */,
+			);
+		};
+		8922FE063070FA7100B6564E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		895E57F5306BA15D00995612 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				8922FCB33070FA7100B6564E /* PreviewTail.swift in Sources */,
+				8922FCB33070FA7100B6564F /* StyledText.swift in Sources */,
+				8922FCB43070FA7100B6564E /* Ghost.swift in Sources */,
+				8922FCB63070FA7100B6564E /* GhostConversation.swift in Sources */,
+				8922FD0B3070FA7100B6564E /* GhostMemory.swift in Sources */,
+				8922FD103070FA7100B6564E /* SakuraScript.swift in Sources */,
+				8922FD133070FA7100B6564E /* GhostEngineSession.swift in Sources */,
+				8922FD173070FA7100B6564E /* EngineTranslation.swift in Sources */,
+				8922FCBB3070FA7100B6564E /* Balloon.swift in Sources */,
+				8922FCBE3070FA7100B6564E /* GhostDictionary.swift in Sources */,
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8922FF043070FA7100B6564E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* Ghost_Widget_Project */;
+			targetProxy = 8922FF033070FA7100B6564E /* PBXContainerItemProxy */;
+		};
+		8922FE043070FA7100B6564E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* Ghost_Widget_Project */;
+			targetProxy = 8922FE033070FA7100B6564E /* PBXContainerItemProxy */;
+		};
+		895E5808306BA15F00995612 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 895E57F8306BA15D00995612 /* GhostWidgetExtension */;
+			targetProxy = 895E5807306BA15F00995612 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8922FF0A3070FA7100B6564E /* Debug configuration for PBXNativeTarget "GhostUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ghost_Widget_Project;
+			};
+			name = Debug;
+		};
+		8922FF0B3070FA7100B6564E /* Release configuration for PBXNativeTarget "GhostUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ghost_Widget_Project;
+			};
+			name = Release;
+		};
+		000000000000000011000000 /* Debug configuration for PBXProject "Ghost_Widget_Project" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PROJECT_UNIQUE_VALUE = X7434HMK;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		000000000000000012000000 /* Release configuration for PBXProject "Ghost_Widget_Project" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.0;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PROJECT_UNIQUE_VALUE = X7434HMK;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 27.0;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				XROS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		000000000000000111000000 /* Debug configuration for PBXNativeTarget "Ghost_Widget_Project" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Ghost_Widget_Project/Ghost_Widget_Project.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ukagaka Widget";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject;
+				PRODUCT_NAME = "Ukagaka Ghost Widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Debug;
+		};
+		000000000000000112000000 /* Release configuration for PBXNativeTarget "Ghost_Widget_Project" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Ghost_Widget_Project/Ghost_Widget_Project.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				EXCLUDED_SOURCE_FILE_NAMES = "test_*.nar mayura_*.nar ninitan_*.nar";
+				GENERATE_INFOPLIST_FILE = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ukagaka Widget";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject;
+				PRODUCT_NAME = "Ukagaka Ghost Widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+		8922FE0A3070FA7100B6564E /* Debug configuration for PBXNativeTarget "GhostWidgetTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ukagaka Ghost Widget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ukagaka Ghost Widget";
+			};
+			name = Debug;
+		};
+		8922FE0B3070FA7100B6564E /* Release configuration for PBXNativeTarget "GhostWidgetTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ukagaka Ghost Widget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ukagaka Ghost Widget";
+			};
+			name = Release;
+		};
+		895E580C306BA15F00995612 /* Debug configuration for PBXNativeTarget "GhostWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = GhostWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GhostWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GhostWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.GhostWidget;
+				PRODUCT_NAME = "Ghost Widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		895E580D306BA15F00995612 /* Release configuration for PBXNativeTarget "GhostWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = GhostWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = W796WN732K;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GhostWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GhostWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joshalbrightpersonalteam.GhostWidgetProject.GhostWidget;
+				PRODUCT_NAME = "Ghost Widget";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8922FF093070FA7100B6564E /* Build configuration list for PBXNativeTarget "GhostUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8922FF0A3070FA7100B6564E /* Debug configuration for PBXNativeTarget "GhostUITests" */,
+				8922FF0B3070FA7100B6564E /* Release configuration for PBXNativeTarget "GhostUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000010000000 /* Build configuration list for PBXProject "Ghost_Widget_Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000011000000 /* Debug configuration for PBXProject "Ghost_Widget_Project" */,
+				000000000000000012000000 /* Release configuration for PBXProject "Ghost_Widget_Project" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		000000000000000110000000 /* Build configuration list for PBXNativeTarget "Ghost_Widget_Project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000111000000 /* Debug configuration for PBXNativeTarget "Ghost_Widget_Project" */,
+				000000000000000112000000 /* Release configuration for PBXNativeTarget "Ghost_Widget_Project" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		8922FE093070FA7100B6564E /* Build configuration list for PBXNativeTarget "GhostWidgetTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8922FE0A3070FA7100B6564E /* Debug configuration for PBXNativeTarget "GhostWidgetTests" */,
+				8922FE0B3070FA7100B6564E /* Release configuration for PBXNativeTarget "GhostWidgetTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		895E580B306BA15F00995612 /* Build configuration list for PBXNativeTarget "GhostWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				895E580C306BA15F00995612 /* Debug configuration for PBXNativeTarget "GhostWidgetExtension" */,
+				895E580D306BA15F00995612 /* Release configuration for PBXNativeTarget "GhostWidgetExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8931EB69307F5D430061BC6B /* XCLocalSwiftPackageReference "Packages/ShioriEngines" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ShioriEngines;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		895E59C1306BD90D00995612 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.20;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8931EB6A307F5D430061BC6B /* ShioriEngines */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ShioriEngines;
+		};
+		8931EB6C307F5D430061BC6B /* ShioriEngines */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ShioriEngines;
+		};
+		895E59C2306BDAC800995612 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 895E59C1306BD90D00995612 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000000 /* Project object */;
+}
